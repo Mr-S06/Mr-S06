@@ -155,20 +155,9 @@ Enterprise-grade SOC environment demonstrating real-world threat detection and i
 - Malware analysis fundamentals
 - Preparing for CompTIA Security+ and Azure Security Engineer certifications
 
----
 
-## 📊 GitHub Activity
 
-<div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sufiyansageer&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sufiyansageer&layout=compact&langs_count=8&theme=tokyonight"/>
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sufiyansageer&theme=tokyonight)](https://git.io/streak-stats)
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 
